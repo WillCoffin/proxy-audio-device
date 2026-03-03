@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -276,7 +276,6 @@
 				};
 			};
 			buildConfigurationList = 2D7477A01578162B00412279 /* Build configuration list for PBXProject "proxyAudioDevice" */;
-			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -284,6 +283,7 @@
 				Base,
 			);
 			mainGroup = 2D74779B1578162B00412279;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = 2D7477AA1578168D00412279 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
